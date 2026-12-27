@@ -1,0 +1,64 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dépendances
+node_modules
+
+# Build
+dist
+dist-ssr
+*.tsbuildinfo
+
+# Variables d'environnement
+.env
+*.local
+!.env.example
+
+# Caches
+.cache/
+.temp/
+.vite/
+.eslintcache
+.stylelintcache
+*.timestamp-*-*.mjs
+
+# Tests
+coverage
+__screenshots__/
+/cypress/videos/
+/cypress/screenshots/
+/cypress/downloads/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+
+# IntelliJ / WebStorm
+.idea
+*.iml
+*.iws
+*.ipr
+out/
+
+# VS Code (on ne partage que les extensions recommandées)
+.vscode/*
+!.vscode/extensions.json
+*.code-workspace
+
+# Visual Studio
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Fichiers système et temporaires
+.DS_Store
+Thumbs.db
+desktop.ini
+*.sw?
